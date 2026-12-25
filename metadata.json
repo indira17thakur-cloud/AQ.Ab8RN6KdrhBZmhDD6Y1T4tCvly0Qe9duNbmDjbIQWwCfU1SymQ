@@ -1,0 +1,6 @@
+{
+  "name": "Creator AI",
+  "description": "Structured coding mentor and studio assistant in the clean spirit of Gemini and Xcode, teaching mobile, systems, AI, and embedded engineering with voice read-aloud.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
